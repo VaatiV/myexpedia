@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xpedia - Manage Flight Classs</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.2/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/xpedia.css">
+</head>
+<body>
+<div class="container-fluid">
+<nav class="navbar navbar-expand-lg navbar-light bg-light mb-3" id="xpedia-nav"></nav>
+<h4 class="mb-3">Flight Class Management</h4>
+<div id="flightclassnotifications"></div>
+<table class="table table-sm table-striped table-hover" id="flightclasstable">
+<thead>
+<th>#</th>
+<th>Flight #</th><th>Class</th><th>Seats</th><th>Price</th><th>Currency</th>
+<th></th><!-- Editing the record -->
+</thead>
+<tbody></tbody>
+</table>
+<button class="btn btn-sm btn-success" id="addnewflightclass"><i class="fas fa-plus"></i> Add New Flight Class</button>
+</div>
+
+<div class="modal" tabindex="-1" role="dialog" id="flightclassdetailsmodal">
+<div class="modal-dialog" role="document">
+<div class="modal-content">
+<div class="modal-header">
+<h5 class="modal-title">Flight Class Details</h5>
+<button type="button" class="close" data-dismiss="modal" aria-label="Close">
+<span aria-hidden="true">&times;</span>
+</button>
+</div>
+<div class="modal-body">
+<div id="notifications"></div>
+<input type="hidden" id="flightclassid" value="0">
+<div class="form-group">
+<label for="flightid">Flight</label>
+<select class="form-control form-control-sm" id="flightid" required>
+<option value="0">-- Select Flight --</option>
+</select>
+</div>
+<div class="form-group">
+<label for="bookingclassid">Booking Class</label>
+<select class="form-control form-control-sm" id="bookingclassid" required>
+<option value="0">-- Select Booking Class --</option>
+</select>
+</div>
+<div class="form-group">
+<label for="noofseats">No. of Seats</label>
+<input type="number" class="form-control form-control-sm" id="noofseats" required>
+</div>
+<div class="form-group">
+<label for="price">Price</label>
+<input type="number" class="form-control form-control-sm" id="price" step="0.01" required>
+</div>
+<div class="form-group">
+<label for="currency">Currency</label>
+<input type="text" class="form-control form-control-sm" id="currency" required>
+</div>
+
+</div>
+<div class="modal-footer">
+<button type="button" class="btn btn-success btn-sm" id="saveflightclass"><i class='fas fa-save fa-lg'></i> Save changes</button>
+<button type="button" class="btn btn-outline-danger btn-sm" data-dismiss="modal"><i class='fas fa-times fa-lg'></i> Close</button>
+</div>
+</div>
+</div>
+</div>
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.1/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.2/js/bootstrap.min.js"></script>
+<script src="js/common.js"></script>
+<script src="js/navigation.js"></script>
+<script src="js/flightclass.js"></script>
+</html>

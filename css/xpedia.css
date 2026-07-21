@@ -1,0 +1,16 @@
+body {
+    background-color: #f7f8fa;
+}
+
+#xpedia-nav {
+    border-bottom: 1px solid #e2e2e2;
+}
+
+.table td, .table th {
+    vertical-align: middle;
+}
+
+.modal-body .form-group label {
+    font-weight: 600;
+    font-size: 0.85rem;
+}
